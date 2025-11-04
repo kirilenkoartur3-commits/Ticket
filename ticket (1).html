@@ -1,0 +1,121 @@
+<html lang="ru">
+ <head> 
+  <meta charset="UTF-8"> 
+  <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1"> 
+  <title>Ticket - mvg-abo-ticket.info</title> 
+  <link rel="stylesheet" href="/static/css/styles.css"> 
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css"> 
+ </head> 
+ <body> 
+  <div class="container"> 
+   <div class="ticket-card"> 
+    <div class="ticket-title"> 
+     <div style="position: absolute; left: 32px; display: flex; gap: 14px;"> 
+      <img src="/static/images/eee.png" alt="EEE" style="height: 30px;width: auto;"> 
+     </div> 
+     <h2>D-TICKET</h2> 
+    </div> 
+    <div class="qr-container"> 
+     <img src="/static/uploads/1759114427042710486.jpeg" alt="QR код билета" class="qr-code"> 
+    </div> 
+    <div class="ticket-number"> 
+     <h3>10027228DT10-01</h3> 
+     <div class="mvg-animation-container"> 
+      <div class="mvg-animation"> 
+       <img src="/static/images/d-ticket.png" alt="MVG" style="height: 30px;width: auto;"> 
+      </div> 
+     </div> 
+    </div> 
+    <div class="ticket-details"> 
+     <div class="detail-row"> 
+      <div class="icon">
+       <i class="fas fa-clock"></i>
+      </div> 
+      <div class="label">
+       Gültig von
+      </div> 
+      <div class="value">
+       2025-11-01 - 00:00
+      </div> 
+     </div> 
+     <div class="detail-row"> 
+      <div class="icon"></div> 
+      <div class="label">
+       Gültig bis
+      </div> 
+      <div class="value">
+       2025-11-30 - 03:00
+      </div> 
+     </div> 
+     <div class="detail-row"> 
+      <div class="icon"></div> 
+      <div class="label">
+       Volumen
+      </div> 
+      <div class="value">
+       Deutschland
+      </div> 
+     </div> 
+     <div class="detail-row"> 
+      <div class="icon"></div> 
+      <div class="label">
+       Vielfalt
+      </div> 
+      <div class="value">
+       2. Klasse
+      </div> 
+     </div> 
+    </div> 
+    <div class="ticket-owner"> 
+     <div class="detail-row"> 
+      <div class="icon">
+       <i class="fas fa-user"></i>
+      </div> 
+      <div class="label">
+       Ticketinhaber
+      </div> 
+      <div class="value">
+       Kyrylenko Artur
+      </div> 
+     </div> 
+     <div class="detail-row"> 
+      <div class="icon">
+       <i class="fas fa-calendar"></i>
+      </div> 
+      <div class="label">
+       Geburtsdatum
+      </div> 
+      <div class="value">
+       16.08.2004
+      </div> 
+     </div> 
+    </div> 
+    <div class="ticket-info"> 
+     <p>Gültig bundesweit für beliebig viele Fahrten in allen S-Bahnen, Verkehrsverbünden und beteiligten Verkehrsunternehmen.</p> 
+     <p>Tickets sind nicht übertragbar, nicht umtauschbar und nicht erstattungsfähig.</p> 
+    </div> 
+    <div class="ticket-actions"> 
+     <button id="copyLink" class="button">Ticketlink kopieren</button> 
+    </div> 
+   </div> 
+  </div> 
+  <script>
+        document.addEventListener('DOMContentLoaded', function() {
+            const copyButton = document.getElementById('copyLink');
+
+            copyButton.addEventListener('click', function() {
+                const ticketUrl = 'http://wsw-abo-ticket.info/ticket/1759114427042710486';
+
+                const tempInput = document.createElement('input');
+                tempInput.value = ticketUrl;
+                document.body.appendChild(tempInput);
+                tempInput.select();
+                document.execCommand('copy');
+                document.body.removeChild(tempInput);
+
+                alert('Ticket-Link kopiert!');
+            });
+        });
+    </script> 
+ </body>
+</html>
